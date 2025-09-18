@@ -1,5 +1,48 @@
+<!DOCTYPE html>
 <html>
-    HI Su Man
-    <h1>This is heading</h1>
-    <a href="https://www.google.com">This is google</a>
+
+<head>
+    <title>NyiLynn</title>
+    <style>
+        body {
+            background-color: pink;
+            text-align: center;
+            display: flex;
+            /* These two following lines will automatically
+             align our children element to be centred 
+             both vertically and horizontally
+             */
+            justify-content: center;
+            align-items: center;
+        }
+
+        img {
+            width: 100px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Head And Tail project</h1>
+        <img id="coinFace" src="https://flickshare-landing.vercel.app/merilyn.jpeg">
+        <br>
+        <button id="flipButton">Flip</button>
+    </div>
+</body>
+
+<script>
+    const element1 = document.getElementById("coinFace");
+    const element2 = document.getElementById("flipButton");
+
+    element2.onclick = () => {
+        const randomNumber = Math.floor(Math.random() * 2);
+        if (randomNumber === 0) {
+            element1.src = "https://flickshare-landing.vercel.app/merilyn.jpeg";
+        } else {
+            element1.src = "https://flickshare-landing.vercel.app/derek.jpeg";
+        }
+    };
+</script>
 </html>
